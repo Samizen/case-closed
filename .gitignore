@@ -1,0 +1,39 @@
+# Unity generated directories
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Visual Studio and IDE files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Debugging and crash files
+*.pdb
+*.mdb
+*.stackdump
+sysinfo.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private local music collection
+/Assets/_Game/Audio/PrivateMusic/
+/Assets/_Game/Audio/PrivateMusic.meta
