@@ -186,7 +186,7 @@ Light:
     m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
-    m_Strength: 1
+    m_Strength: 0.8
     m_Bias: 0.05
     m_NormalBias: 0.4
     m_NearPlane: 0.2
@@ -239,13 +239,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 203844586}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalRotation: {x: 0.65257, y: -0.1908214, z: 0.17485557, w: 0.7121553}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+  m_LocalEulerAnglesHint: {x: 85, y: -30, z: 0}
 --- !u!4 &322873113 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1986954146617455938, guid: 561f13ede6ae28940a1329963d955a26, type: 3}
@@ -295,7 +295,7 @@ GameObject:
   - component: {fileID: 485611529}
   - component: {fileID: 485611528}
   - component: {fileID: 485611527}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Tabletop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -324,7 +324,7 @@ BoxCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 485611525}
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 13400000, guid: 6cbd0403f8144954c8b4a947cf5b5d3b, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -499,7 +499,7 @@ Camera:
     height: 1
   near clip plane: 0.05
   far clip plane: 50
-  field of view: 60.000004
+  field of view: 36.2
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -616,7 +616,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1986954146617455938, guid: 561f13ede6ae28940a1329963d955a26, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.75
+      value: 0.76
       objectReference: {fileID: 0}
     - target: {fileID: 1986954146617455938, guid: 561f13ede6ae28940a1329963d955a26, type: 3}
       propertyPath: m_LocalPosition.z
@@ -628,15 +628,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1986954146617455938, guid: 561f13ede6ae28940a1329963d955a26, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1986954146617455938, guid: 561f13ede6ae28940a1329963d955a26, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1986954146617455938, guid: 561f13ede6ae28940a1329963d955a26, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1986954146617455938, guid: 561f13ede6ae28940a1329963d955a26, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
